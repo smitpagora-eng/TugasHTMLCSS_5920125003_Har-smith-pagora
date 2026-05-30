@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>submit buttons</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+
+            body {
+                font-family: arial, sans-serif;
+                padding: 40px;
+                background-color: #f5f5f5;
+            }
+
+            .form-container {
+                padding: 30px;
+                border-radius: 8px;
+                max-width: 400px;
+                margin: 0 auto;
+                box-shadow: 0 2px 10px rgba(0,0,0,1);
+            }
+
+            input[type="text"],
+            input[type="email"] {
+                width: 100px;
+                padding: 10px;
+                margin-bottom: 15px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                box-sizing: border-box;
+            }
+            input#submit {
+            color: #444444;
+            text-shadow: 0px 1px 1px #ffffff;
+border-bottom: 2px solid #b2b2b2;
+background-color: #b9e4e3;
+background: -webkit-gradient(linear, left top, 
+left bottom, from(#beeae9), to(#a8cfce));
+background: -moz-linear-gradient(top, #beeae9, #a8cfce);
+background: -o-linear-gradient(top, #beeae9, #a8cfce);
+background: -ms-linear-gradient(top, #beeae9, #a8cfce);}
+input#submit:hover {
+color: #333333;
+border: 1px solid #a4a4a4;
+border-top: 2px solid #b2b2b2;
+background-color: #a0dbc4;
+background: -webkit-gradient(linear, left top, 
+left bottom, from(#a8cfce), to(#beeae9));
+background: -moz-linear-gradient(top, #a8cfce, #beeae9);
+background: -o-linear-gradient(top, #a8cfce, #beeae9);
+background: -ms-linear-gradient(top, #a8cfce, #beeae9);}
+            
+        </style>
+    </head>
+    <body>
+        <div class="form-container"></div>
+        <h2>FORM REGISTRASI</h2>
+        <input type="text" placeholder="nama lengkap" required>
+        <input type="email" placeholder="email" required>
+        <input type="submit" id="submit" value="kirim sekarang">
+    </body>
+</html>

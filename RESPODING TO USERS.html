@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, 
+    initial-scale=1,0">
+    <title>Hover Active Focus</title>
+    <style>
+        body {
+            font-family: arial, sans serif;
+            background-color: #f4f4f4;
+            padiding: 40px;
+        }
+
+        .conteiner{
+            width: 500px;
+            margin: aouto;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        input{
+            padding: 6px 12px 6px 12px;
+            border: 1px solid #665544;
+            font-size: 16px;
+        }
+
+        input.submit{
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        input.submit:active{
+            background-color: chocolate;
+        }
+        input.text{
+            color: cccccc;
+        }
+
+        input.text:focus{
+            color: #665544;
+            border: 2px solid #665544;
+            outline: none;
+        }
+    </style>
+
+    <link rel="stylheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form>
+        <input type="text" class="placeholder="Enter email address>
+
+        <input type="submit" class="submit" value="submit">
+        </form>
+    </div>
+</body>
+</html>
